@@ -1,0 +1,51 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+.main-content {
+  max-width: 1000px;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.main-content h1,
+.main-content h2,
+.main-content h3 {
+  margin-top: 1.6em;
+}
+
+.main-content table {
+  display: table;
+  width: 100%;
+  font-size: 15px;
+  border-collapse: collapse;
+  margin: 1em 0;
+}
+
+.main-content table th,
+.main-content table td {
+  border: 1px solid #dfe3e8;
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.main-content table th {
+  background: #f5f7fa;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.main-content table a {
+  color: #0366d6;
+  text-decoration: none;
+}
+
+@media (max-width: 700px) {
+  .main-content table {
+    display: block;
+    overflow-x: auto;
+    white-space: normal;
+  }
+}
